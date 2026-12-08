@@ -76,7 +76,7 @@ nav .wrap {
 }
 
 .logo {
-    font: 800 22px var(--display);
+    font: 800 10px var(--display);
     letter-spacing: -.04em;
 }
 
@@ -490,7 +490,7 @@ nav .wrap {
 ======================================== */
 
 .why {
-    padding: 0;
+    padding: 60px 0px;
     height: 380vh;
     background: var(--paper);
 }
