@@ -1,0 +1,1218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dr M.R Khan Dental</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- FONT: swap the family name here AND in --display / --body below to change fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+
+<!-- NAVIGATION -->
+<nav>
+    <div class="wrap">
+
+        <a href="#top" class="logo">Dr M.R Khan Dental Studio</a>
+
+        <div class="links" id="navLinks">
+            <a href="#services">Services</a>
+            <a href="#about">About</a>
+            <a href="#team">Team</a>
+            <a href="#reviews">Reviews</a>
+            <a href="#footer">Contact</a>
+
+        </div>
+
+        <button class="btn dark nav-book" data-book>
+            Book appointment
+        </button>
+
+        <button class="burger" id="burger"
+                aria-label="Open navigation"
+                aria-expanded="false"
+                aria-controls="navLinks">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+    </div>
+</nav>
+
+<div class="nav-overlay" id="navOverlay"></div>
+
+
+<!-- HERO: frames live in the frames/ folder (f001.jpg to f101.jpg). Replace those files to change the animation. -->
+
+<header class="hero2" id="top">
+
+    <div class="pin">
+
+        <canvas id="cv" aria-label="Dental clinic scroll animation"></canvas>
+
+        <div class="shade"></div>
+
+        <!-- SCENES: text that fades in/out as you scroll. data-in / data-out are scroll progress (0 to 1) through the hero. Position classes: pos-br, pos-tl, pos-mr, pos-bl -->
+
+        <div class="scene" data-in="-1" data-out=".22">
+
+            <div class="tag">
+                Modern dental care<b>made gentle.</b>
+            </div>
+
+            <div class="copy pos-br">
+
+                <h1>
+                    Your best smile<br>starts here.
+                </h1>
+
+                <p>
+                    Gentle, modern care for the whole family, from routine checkups to full smile makeovers.
+                </p>
+
+                <div class="cta">
+
+                    <button class="btn dark" data-book>
+                        Book appointment
+                    </button>
+
+                    <a class="btn ghost" href="#services">
+                        Explore services
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="scene" data-in=".27" data-out=".49">
+
+            <div class="copy pos-tl">
+
+                <h2>Painless by design.</h2>
+
+                <p>
+                    Numbing gels, gentle tools and a team that checks in with you at every step.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="scene" data-in=".54" data-out=".76">
+
+            <div class="copy pos-mr">
+
+                <h2>Seen the same day.</h2>
+
+                <p>
+                    Toothache or a chipped tooth? We keep slots open every day for urgent visits.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="scene" data-in=".81" data-out="2">
+
+            <div class="copy pos-bl">
+
+                <h2>
+                    Ready when<br>you are.
+                </h2>
+
+                <p>
+                    Clear, honest pricing and a written quote before any treatment begins.
+                </p>
+
+                <div class="cta">
+
+                    <button class="btn dark" data-book>
+                        Book appointment
+                    </button>
+
+                    <a class="btn ghost" href="#services">
+                        Explore services
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="prog">
+            <i id="pg"></i>
+        </div>
+
+    </div>
+
+</header>
+
+
+<!-- WHY NOVA: add or remove .wcard blocks; keep style="--i:N" counting 0,1,2,3 (max 4 cards without changing the CSS) -->
+
+<section class="why" id="why">
+
+    <div class="stage">
+
+        <div class="head">
+
+            <h2>Why choose Dr M.R Khan Dental?</h2>
+
+        </div>
+
+        <div class="deck" id="deck">
+
+            <article class="wcard" style="--i:0">
+
+                <h3>Painless by design</h3>
+
+                <p>
+                    Numbing gels, gentle tools and a team that checks in with you at every step.
+                </p>
+
+            </article>
+
+
+            <article class="wcard" style="--i:1">
+
+                <h3>Seen the same day</h3>
+
+                <p>
+                    Toothache or a chipped tooth? We keep slots open every day for urgent visits.
+                </p>
+
+            </article>
+
+
+            <article class="wcard" style="--i:2">
+
+                <h3>Clear, honest pricing</h3>
+
+                <p>
+                    You get a written quote before any treatment begins, with no surprises.
+                </p>
+
+            </article>
+
+
+            <article class="wcard" style="--i:3">
+
+                <h3>Care for the whole family</h3>
+
+                <p>
+                    From first teeth to dentures, one friendly practice for every age.
+                </p>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SERVICES -->
+
+<section id="services">
+
+    <div class="wrap">
+
+        <div class="head">
+
+            <h2>Everything your smile needs.</h2>
+
+            <p>
+                Choose a treatment to get started, or book a general visit and we will guide you.
+            </p>
+
+        </div>
+
+
+        <div class="grid bento">
+
+            <article class="card" data-service="General checkup">
+
+                <div class="ph">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=800&q=80"
+                        alt="Dental checkup"
+                    >
+
+                </div>
+
+                <div class="tx">
+
+                    <h3>General checkup</h3>
+
+                    <p>
+                        Exam, cleaning and a clear plan for keeping your teeth healthy.
+                    </p>
+
+                    <div class="go">
+                        Book this <span>→</span>
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <article class="card" data-service="Teeth whitening">
+
+                <div class="ph">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=800&q=80"
+                        alt="Teeth whitening"
+                    >
+
+                </div>
+
+                <div class="tx">
+
+                    <h3>Teeth whitening</h3>
+
+                    <p>
+                        Brighten your smile several shades in a single comfortable visit.
+                    </p>
+
+                    <div class="go">
+                        Book this <span>→</span>
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <article class="card" data-service="Braces & aligners">
+
+                <div class="ph">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1598256989800-fe5f95da9787?auto=format&fit=crop&w=800&q=80"
+                        alt="Aligners"
+                    >
+
+                </div>
+
+                <div class="tx">
+
+                    <h3>Braces &amp; aligners</h3>
+
+                    <p>
+                        Straighter teeth with discreet clear aligners or classic braces.
+                    </p>
+
+                    <div class="go">
+                        Book this <span>→</span>
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <article class="card" data-service="Dental implants">
+
+                <div class="ph">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=800&q=80"
+                        alt="Dental implants"
+                    >
+
+                </div>
+
+                <div class="tx">
+
+                    <h3>Dental implants</h3>
+
+                    <p>
+                        Permanent, natural-looking replacements for missing teeth.
+                    </p>
+
+                    <div class="go">
+                        Book this <span>→</span>
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <article class="card" data-service="Children's dentistry">
+
+                <div class="ph">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1588776814546-daab30f310ce?auto=format&fit=crop&w=800&q=80"
+                        alt="Children's dentistry"
+                    >
+
+                </div>
+
+                <div class="tx">
+
+                    <h3>Children's dentistry</h3>
+
+                    <p>
+                        Friendly visits that help kids feel calm and confident.
+                    </p>
+
+                    <div class="go">
+                        Book this <span>→</span>
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <article class="card" data-service="Emergency care">
+
+                <div class="ph">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1629909615184-74f495363b67?auto=format&fit=crop&w=800&q=80"
+                        alt="Emergency dental care"
+                    >
+
+                </div>
+
+                <div class="tx">
+
+                    <h3>Emergency care</h3>
+
+                    <p>
+                        Toothache or a chipped tooth? We will see you the same day.
+                    </p>
+
+                    <div class="go">
+                        Book this <span>→</span>
+                    </div>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ABOUT -->
+
+
+<section id="about">
+
+    <div class="about-panel">
+
+        <div class="about-image">
+
+            <img
+                src="images/about.jpeg"
+                alt="Dentist providing patient care"
+            >
+
+            <div class="image-label">
+                <span></span>
+               Dr  M.R Khan Dental
+            </div>
+
+        </div>
+
+        <div class="about-text">
+
+            <div class="about-eyebrow">
+                <span></span>
+                A LITTLE ABOUT US
+            </div>
+
+            <h2>
+                Dentistry with
+                <em>a different</em>
+                perspective.
+            </h2>
+
+            <p>
+               Dr  M.R Khan Dental was built for people who put off the dentist.
+                Our rooms are bright, our appointments are unhurried,
+                and we explain every step before we start.
+            </p>
+
+            <p>
+                With modern technology, digital scans and a thoughtful
+                approach, we make every visit feel a little easier.
+            </p>
+
+            <button class="btn about-btn" data-book>
+                Get to know us <span>↗</span>
+            </button>
+
+             <div class="band-phone">
+                <span>Prefer to speak to us?</span>
+
+                <a href="tel:+27366314607">
+                    +27 36 631 4607
+                </a>
+            </div>
+
+            <div class="about-note">
+                <span>01</span>
+                <p>Thoughtful care. Comfortable experiences.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- TEAM -->
+
+
+<div class="team-carousel" id="team">
+
+    <div class="grid team" id="teamTrack">
+
+        <article class="card">
+
+                <div class="ph">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=600&q=80"
+                        alt="Dr. Amara Nkosi"
+                    >
+
+                </div>
+
+                <div class="tx">
+
+                    <h3>Dr. Muhammed Khan</h3>
+
+                    <p>Lead dentist</p>
+
+                </div>
+
+            </article>
+
+
+            <article class="card">
+
+                <div class="ph">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=600&q=80"
+                        alt="Dr. Liam Pretorius"
+                    >
+
+                </div>
+
+                <div class="tx">
+
+                    <h3>Dr. ismael Mulla</h3>
+
+                    <p>Orthodontist</p>
+
+                </div>
+
+            </article>
+
+
+            <article class="card">
+
+                <div class="ph">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=600&q=80"
+                        alt="Dr. Naledi Dube"
+                    >
+
+                </div>
+
+                <div class="tx">
+
+                    <h3>Dr. Candance Jones</h3>
+
+                    <p>Paediatric dentist</p>
+
+                </div>
+
+            </article>
+
+
+            <article class="card">
+
+                <div class="ph">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1537368910025-700350fe46c7?auto=format&fit=crop&w=600&q=80"
+                        alt="Dr. Sam Naidoo"
+                    >
+
+                </div>
+
+                <div class="tx">
+
+                    <h3>Dr. Sam Richmond</h3>
+
+                    <p>Implant specialist</p>
+
+                </div>
+
+            </article>
+
+    </div>
+
+    <div class="team-controls">
+
+        <div class="team-counter">
+            <span id="teamCurrent">01</span>
+            <span class="counter-line"> </span>
+            <span>04</span>
+        </div>
+
+        <div class="team-arrows">
+
+            <button class="team-arrow" id="teamPrev" aria-label="Previous dentist">
+                ←
+            </button>
+
+            <button class="team-arrow" id="teamNext" aria-label="Next dentist">
+                →
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- REVIEWS -->
+
+<section id="reviews" style="padding-top:0">
+
+    <div class="wrap">
+
+        <div class="head">
+
+            <h2>Patients who stopped dreading it.</h2>
+
+        </div>
+
+
+        <div class="grid">
+
+            <article class="card quote" style="cursor:default">
+
+                <p>
+                    Had no appointment because of no vodacom signal in my area for 17 days. Drove into town with no expectations but he still helped me after seeing his booked patients. Well done dr. Exellent work. Will see you again.
+                </p>
+
+                <small>Anton Roux</small>
+
+            </article>
+
+
+            <article class="card quote" style="cursor:default">
+
+                <p>
+                    I recently had the pleasure of visiting Dr. Khan's dental practice, and I can't recommend it highly enough. Dr. Khan's exceptional skills were evident from the moment I walked in. Not only did he provide top-notch dental care, but his attention to detail and commitment to ensuring a comfortable experience truly stood out
+                </p>
+
+                <small>Noorie Sukedeo</small>
+
+            </article>
+
+
+            <article class="card quote" style="cursor:default">
+
+                <p>
+                    Dr M.R Khan caresabout patients coming in for his service. He is a professional doctor in his discipline and very patient and open heartedly to his service. I really do recommend his excellence.
+                </p>
+
+                <small>Zuko Nogaga</small>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+
+<section style="padding-top:0">
+    <div class="wrap">
+        <div class="band">
+
+            <h2>Ready for a healthier smile?</h2>
+
+            <p>
+                Pick a service, tell us how to reach you,
+                and we will confirm your visit.
+            </p>
+
+            <div class="band-actions">
+
+                <button class="btn" data-book>
+                    Book appointment
+                </button>
+
+                <a href="tel:+27366314607" class="btn btn-call">
+                    <i class="fas fa-phone-alt"></i>
+                    Call us
+                </a>
+
+            </div>
+
+            <div class="band-phone">
+                <span>Prefer to speak to us?</span>
+
+                <a href="tel:+27366314607">
+                    +27 36 631 4607
+                </a>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+
+
+    
+<footer class="nova-footer" id="footer">
+
+    <div class="wrap">
+
+        <!-- TOP FOOTER -->
+        <div class="footer-top">
+
+            <!-- BRAND -->
+            <div class="footer-brand">
+                <a href="#top" class="footer-logo">Dr M.R Khan Dental<span>.</span></a>
+
+                <p>
+                    Modern dentistry, thoughtful care and
+                    confident smiles. Here for every stage
+                    of your smile journey.
+                </p>
+            </div>
+
+            <!-- NAVIGATION -->
+            <div class="footer-column">
+                <h4>Explore</h4>
+                <a href="#top">Home</a>
+                <a href="#about">About us</a>
+                <a href="#team">Our team</a>
+                <a href="#reviews">Testimonials</a>
+            </div>
+
+            <!-- SERVICES -->
+            <div class="footer-column">
+                <h4>Our services</h4>
+                <a href="#services">General checkups</a>
+                <a href="#services">Teeth whitening</a>
+                <a href="#services">Braces & aligners</a>
+                <a href="#services">Dental implants</a>
+            </div>
+
+            <!-- CONTACT -->
+            <div class="footer-column">
+                <h4>Get in touch</h4>
+                <a href="#top" data-book>Book an appointment</a>
+                <a href="mailto:drmrk578@gmail.com">
+                    Email us
+                </a>
+                <a href="#about">Visit our practice</a>
+            </div>
+
+
+            <!-- Location-->
+            <div class="footer-column">
+                <h4>Call us</h4>
+                <p>Telephone : +27 36 631 4607</p>
+               
+                <p>
+                    Address: Shop 51 Oval Shopping Centre,
+                    Queen Street,
+                    Ladysmith, 3370
+                </p>
+                <p>
+                    Email: drmrk578@gmail.com
+                </p>
+                
+            </div>
+
+        </div>
+
+
+        <!-- BIG SLOGAN -->
+        <div class="footer-statement">
+            <span>YOUR SMILE, OUR PRIORITY.</span>
+
+            <h2>
+                A healthier smile.<br>
+                <em>A happier you.</em>
+            </h2>
+        </div>
+
+
+        <!-- BOTTOM FOOTER -->
+        <div class="footer-bottom">
+
+            <div class="footer-legal">
+                <span>© 2026 Dr  M.R Khan Dental. All rights reserved.</span>
+                    <a href="#legal" data-legal="terms">Terms of Service</a>
+                    <a href="#legal" data-legal="privacy">Privacy Policy</a>
+            </div>
+
+            <!-- SOCIAL MEDIA -->
+            <div class="footer-social">
+
+                <a href="#" aria-label="Instagram" target="_blank">
+                    <svg viewBox="0 0 24 24">
+                        <rect x="3" y="3" width="18" height="18" rx="5"/>
+                        <circle cx="12" cy="12" r="4"/>
+                        <circle cx="18" cy="6" r="1" class="fill"/>
+                    </svg>
+                </a>
+
+                <a href="#" aria-label="Facebook" target="_blank">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M14 8h4V3h-4c-4 0-6 2.5-6 6v2H5v5h3v5h5v-5h4l1-5h-5V9c0-.7.3-1 1-1z"/>
+                    </svg>
+                </a>
+
+                <a href="#" aria-label="TikTok" target="_blank">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M14 3v11a4 4 0 1 1-4-4"/>
+                        <path d="M14 3c.5 3 2.5 5 5 5"/>
+                    </svg>
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</footer>
+
+    
+
+
+<!-- LEGAL POPUP -->
+
+<div class="legal-modal" id="legalModal" aria-hidden="true">
+
+    <div class="legal-overlay" data-close-legal></div>
+
+    <div class="legal-box" role="dialog" aria-modal="true"
+         aria-labelledby="legalTitle">
+
+        <div class="legal-header">
+
+            <div>
+                <span class="legal-label">DR KHAN DENTAL</span>
+                <h2 id="legalTitle">Legal information.</h2>
+            </div>
+
+            <button class="legal-close" data-close-legal
+                    aria-label="Close popup">
+                &times;
+            </button>
+
+        </div>
+
+        <!-- TABS -->
+
+        <div class="legal-tabs">
+
+            <button class="legal-tab active" data-tab="terms">
+                Terms of Service
+            </button>
+
+            <button class="legal-tab" data-tab="privacy">
+                Privacy Policy
+            </button>
+
+        </div>
+
+        <!-- CONTENT -->
+
+        <div class="legal-content">
+
+            <!-- TERMS -->
+
+            <div class="legal-panel active" id="terms">
+
+                <span class="legal-date">TERMS & CONDITIONS</span>
+
+                <h3>Terms of Service</h3>
+
+                <p>
+                    Welcome to Dr Khan Dental. By using our website
+                    and booking our services, you agree to the
+                    following terms and conditions.
+                </p>
+
+                <h4>1. Appointments</h4>
+
+                <p>
+                    Appointment requests submitted through our website
+                    are subject to confirmation by our practice.
+                    Please contact us if you need to change or cancel
+                    an appointment.
+                </p>
+
+                <h4>2. Dental Services</h4>
+
+                <p>
+                    Information provided on this website is intended
+                    for general information purposes. Every patient's
+                    dental needs are different. Treatment options
+                    should be discussed with a qualified dental
+                    professional following an appropriate assessment.
+                </p>
+
+                <h4>3. Payments and Fees</h4>
+
+                <p>
+                    Treatment fees, payment arrangements and any
+                    applicable costs will be communicated by the
+                    practice before treatment where reasonably possible.
+                </p>
+
+                <h4>4. Website Use</h4>
+
+                <p>
+                    You agree not to misuse this website, interfere
+                    with its operation or submit false information
+                    through its forms.
+                </p>
+
+                <h4>5. Changes to These Terms</h4>
+
+                <p>
+                    We may update these terms when necessary.
+                    Updated terms will be published on this website.
+                </p>
+
+                <h4>6. Contact</h4>
+
+                <p>
+                    For questions regarding these terms, please
+                    contact Dr Khan Dental using the contact details
+                    provided on our website.
+                </p>
+
+            </div>
+
+            <!-- PRIVACY -->
+
+            <div class="legal-panel" id="privacy">
+
+                <span class="legal-date">YOUR PRIVACY MATTERS</span>
+
+                <h3>Privacy Policy</h3>
+
+                <p>
+                    At Dr Khan Dental, we respect your privacy and
+                    are committed to handling your personal
+                    information responsibly.
+                </p>
+
+                <h4>1. Information We Collect</h4>
+
+                <p>
+                    We may collect information such as your name,
+                    contact number, email address and information
+                    you voluntarily submit when making an enquiry
+                    or requesting an appointment.
+                </p>
+
+                <h4>2. How We Use Your Information</h4>
+
+                <p>
+                    Your information may be used to respond to
+                    enquiries, manage appointments, communicate
+                    with you and provide requested services.
+                </p>
+
+                <h4>3. Medical Information</h4>
+
+                <p>
+                    Information relating to your dental health
+                    may be collected when necessary for patient
+                    care. Such information must be handled with
+                    appropriate confidentiality and safeguards.
+                </p>
+
+                <h4>4. Sharing of Information</h4>
+
+                <p>
+                    We do not sell your personal information.
+                    Information may be shared where necessary
+                    for legitimate healthcare, operational or
+                    legal purposes, subject to applicable
+                    privacy requirements.
+                </p>
+
+                <h4>5. Data Security</h4>
+
+                <p>
+                    We take reasonable measures to protect
+                    personal information against unauthorised
+                    access, loss or misuse.
+                </p>
+
+                <h4>6. Your Privacy Rights</h4>
+
+                <p>
+                    Subject to applicable law, you may request
+                    access to, correction of or information
+                    about the processing of your personal data.
+                </p>
+
+                <h4>7. Cookies</h4>
+
+                <p>
+                    Our website may use cookies or similar
+                    technologies to improve website functionality
+                    and understand website usage.
+                </p>
+
+                <h4>8. Contact Us</h4>
+
+                <p>
+                    For privacy-related questions or requests,
+                    contact Dr Khan Dental using the contact
+                    details provided on our website.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="legal-footer">
+            <span>DR KHAN DENTAL</span>
+            <span>Thank you for trusting us with your smile.</span>
+        </div>
+
+    </div>
+
+</div>
+
+
+
+
+  <!-- <div class="wrap"><span>© 2026Dr  M.R Khan DentalDental</span><span>Mon to Fri 8:00 to 17:00 · Sat 9:00 to 13:00</span></div> -->
+
+
+<!-- BOOKING MODAL -->
+    <div class="overlay" id="ov" role="dialog" aria-modal="true" aria-labelledby="mt">
+
+    <div class="modal">
+
+        <button class="x" aria-label="Close" id="close">×</button>
+
+        <div class="steps">
+            <i class="on"></i>
+            <i></i>
+            <i></i>
+        </div>
+
+
+        <!-- STEP 1: CHOOSE A SERVICE -->
+
+        <div class="pane on" data-step="1">
+
+            <h3 id="mt">Choose a service</h3>
+
+            <p class="sub">What would you like to book?</p>
+
+            <!-- SERVICE LIST: add or rename options here -->
+
+            <div class="opts" id="opts">
+
+                <label>
+                    <input type="radio" name="svc" value="General checkup">
+                    General checkup
+                </label>
+
+                <label>
+                    <input type="radio" name="svc" value="Teeth whitening">
+                    Teeth whitening
+                </label>
+
+                <label>
+                    <input type="radio" name="svc" value="Braces & aligners">
+                    Braces &amp; aligners
+                </label>
+
+                <label>
+                    <input type="radio" name="svc" value="Dental implants">
+                    Dental implants
+                </label>
+
+                <label>
+                    <input type="radio" name="svc" value="Children's dentistry">
+                    Children's dentistry
+                </label>
+
+                <label>
+                    <input type="radio" name="svc" value="Emergency care">
+                    Emergency care
+                </label>
+
+            </div>
+
+            <p class="err" id="e1"></p>
+
+            <div class="nav2">
+                <span></span>
+                <button class="btn dark" data-next>Continue</button>
+            </div>
+
+        </div>
+
+
+        <!-- STEP 2: PATIENT DETAILS -->
+
+        <div class="pane" data-step="2">
+
+            <h3>Your details</h3>
+
+            <p class="sub">So we know where to send your confirmation.</p>
+
+            <div class="field">
+
+                <label for="n">Full name</label>
+
+                <input id="n" autocomplete="name">
+
+            </div>
+
+            <div class="row">
+
+                <div class="field">
+
+                    <label for="p">Phone</label>
+
+                    <input id="p" type="tel" autocomplete="tel">
+
+                </div>
+
+                <div class="field">
+
+                    <label for="m">Email</label>
+
+                    <input id="m" type="email" autocomplete="email">
+
+                </div>
+
+            </div>
+
+            <div class="row">
+
+                <div class="field">
+
+                    <label for="d">Preferred date</label>
+
+                    <input id="d" type="date">
+
+                </div>
+
+                <div class="field">
+
+                    <label for="t">Preferred time</label>
+
+                    <input id="t" type="time" min="08:00" max="17:00" value="09:00">
+
+                </div>
+
+            </div>
+
+            <div class="field">
+
+                <label for="no">Notes (optional)</label>
+
+                <textarea id="no" rows="2"></textarea>
+
+            </div>
+
+            <p class="err" id="e2"></p>
+
+            <div class="nav2">
+
+                <button class="btn ghost" data-back>Back</button>
+
+                <button class="btn dark" data-next>Confirm booking</button>
+
+            </div>
+
+        </div>
+
+
+        <!-- STEP 3: BOOKING CONFIRMATION -->
+
+        <div class="pane" data-step="3">
+
+            <div class="tick">
+
+                <svg viewBox="0 0 24 24">
+
+                    <path d="M5 12.5l4.5 4.5L19 7.5"/>
+
+                </svg>
+
+            </div>
+
+            <h3>You're booked in.</h3>
+
+            <p class="sub">We will contact you shortly to confirm the time.</p>
+
+            <div class="sum" id="sum"></div>
+
+            <div class="nav2">
+
+                <span></span>
+
+                <button class="btn dark" id="done">Done</button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
